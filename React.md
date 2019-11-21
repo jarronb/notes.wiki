@@ -343,7 +343,7 @@ export default App;
 
 ### custom hooks
 
-#### http
+#### useHttp
 ```javascript
 import { useState, useEffect } from 'react';
 
@@ -374,9 +374,6 @@ export const useHttp = (url, dependencies) => {
 };
 ```
 
-***
-
-#### useHttp
 ```javascript
 const [isLoading, fetchData] = useHttp('https://swapi.co/api/people', []);
 ```
